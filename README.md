@@ -1,7 +1,6 @@
 # Compilateur de Mini-C en Python
 
-Portage du projet Java de Thomas Neuville (Polytech APP4, dépôt Compilateur-du-C).
-Le dossier est autonome. Il contient le compilateur Python, les sources de test du projet
+Le dossier contient le compilateur Python, les sources de test du projet
 initial et un exemple. Python 3.10 ou supérieur suffit pour produire l’assembleur.
 Aucun paquet pip ni environnement Java requis. GCC sert uniquement au mode natif.
 
