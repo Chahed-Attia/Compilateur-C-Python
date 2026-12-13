@@ -1,8 +1,7 @@
 # Compilateur de Mini-C en Python
 
 Le dossier contient le compilateur Python, les sources de test du projet
-initial et un exemple. Python 3.10 ou supérieur suffit pour produire l’assembleur.
-Aucun paquet pip ni environnement Java requis. GCC sert uniquement au mode natif.
+initial et un exemple. Python 3.10 ou supérieur suffit pour produire l’assembleur. GCC sert uniquement au mode natif.
 
 ## Premier essai dans WSL
 
