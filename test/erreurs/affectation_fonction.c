@@ -1,0 +1,3 @@
+// Affectation a une fonction
+int f() { return 1; }
+int main() { f = 3; }
