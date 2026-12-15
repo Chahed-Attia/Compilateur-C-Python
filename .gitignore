@@ -4,3 +4,4 @@ __pycache__/
 /programme
 /a.out
 *.log
+*.exe

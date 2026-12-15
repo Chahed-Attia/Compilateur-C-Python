@@ -9,7 +9,7 @@ OPERATIONS = {
     N.ND_ADD: "add", N.ND_SUB: "sub", N.ND_MUL: "mul", N.ND_DIV: "div", N.ND_MOD: "mod",
     N.ND_LT: "cmplt", N.ND_GT: "cmpgt", N.ND_LE: "cmple", N.ND_GE: "cmpge",
     N.ND_EQ: "cmpeq", N.ND_NEQ: "cmpne", N.ND_NEG: "sub", N.ND_NOT: "push 0\ncmpeq",
-    N.ND_RETURN: "ret", N.ND_DROP: "drop", N.ND_DEBUG: "debug",
+    N.ND_RETURN: "ret", N.ND_DROP: "drop 1", N.ND_DEBUG: "debug",
 }
 
 
